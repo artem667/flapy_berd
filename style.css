@@ -1,0 +1,63 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Courier, monospace;
+    background:
+        linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+        url("images/1679937688_zefirka-club-p-fon-dlya-igri-na-sfe-9.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+
+canvas{
+    display: block;
+    margin: 100px auto;
+
+}
+
+p{
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 0 20px;
+    font-size: 18px;
+    line-height: 1.6;
+    color: #bebebe;
+    animation: arrived 2s ease-in-out;
+}
+
+@keyframes arrived {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+div.game-container {
+    width: 600px;
+    margin: 20px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.start-btn {
+    display: block;;
+    padding: 10px 25px;
+    font-size: 18px;
+    color: #fff;
+    margin-left: 50px;
+    background-color: #001b39;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.start-btn:hover {
+    background-color: #003366;
+}

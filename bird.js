@@ -5,7 +5,11 @@ let ctx = cvs.getContext("2d");
 
 let bird = document.createElement("img");
 bird.src = "images/bird.png";
+<<<<<<< HEAD
 
+=======
+let mode = 0;
+>>>>>>> db3318e (flappy bird)
 let bird_up = document.createElement("img");
 bird_up.src = "images/bird_up.png";
 
@@ -48,7 +52,11 @@ let down = 0;
 const gap = 100;
 function draw() {
     ctx.drawImage(bg, 0, 0);
+<<<<<<< HEAD
     
+=======
+    ctx.drawImage(ground, xpos_of_ground, ypos_of_ground);
+>>>>>>> db3318e (flappy bird)
     // выбираем угол поворота по вертикальной скорости
     let angle = down * 5 * Math.PI / 180; // усиливаем эффект поворота
     angle = Math.max(Math.min(angle, Math.PI / 2), -Math.PI / 4); // ограничиваем от наклона вниз до подъёма
@@ -94,10 +102,13 @@ function draw() {
         } });
 
 
+<<<<<<< HEAD
 
 
 
     ctx.drawImage(ground, xpos_of_ground, ypos_of_ground);
+=======
+>>>>>>> db3318e (flappy bird)
     down += gravity;
     ypos += down;
     if (ypos >= cvs.height - ground.height) {
@@ -113,7 +124,14 @@ function draw() {
         }
     });
     ctx.fillText("score: " + score, 10, cvs.height - 20);
+<<<<<<< HEAD
     requestAnimationFrame(draw);
+=======
+    if (mode == 1) {
+        requestAnimationFrame(draw);
+    }
+
+>>>>>>> db3318e (flappy bird)
 }
 
 
@@ -123,6 +141,10 @@ function draw() {
 
 window.addEventListener("keydown", function (event) {
             if (event.key == " " && ypos < cvs.height - ground.height - bird.height) {
+<<<<<<< HEAD
+=======
+                event.preventDefault();
+>>>>>>> db3318e (flappy bird)
                 down = jumping;
             }
         });
@@ -133,4 +155,19 @@ images.forEach(img => {
     loaded++;
     if (loaded === images.length) draw();
   };
+<<<<<<< HEAD
 });
+=======
+});
+
+
+btnstart = document.querySelector(".start-btn");
+btnstart.addEventListener("click", () => {
+    if (mode == 0) {
+        mode = 1;
+        draw();
+    } else {
+        mode = 0;
+    }
+});
+>>>>>>> db3318e (flappy bird)
